@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu Card</title>
+
+    <style>
+        body{
+            background-color: #f2f2f2;
+        }
+
+        /* MAIN CONTAINER */
+        #container{
+            display: flex;
+            margin: 20px;
+        }
+
+        /* LEFT MENU CARD */
+        #menucard{
+            background-color: brown;
+            height: 550px;
+            width: 250px;
+            color: aliceblue;
+            border-top-left-radius: 15px;
+            border-bottom-left-radius: 15px;
+            padding: 10px;
+        }
+
+        #headline{
+            font-size: 28px;
+            color: white;
+            font-family: fantasy;
+            text-align: center;
+        }
+
+        #since{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            text-align: center;
+            margin-top: 5px;
+        }
+
+        #menuhead{
+            background-color: rgb(250, 126, 37);
+            border-top-right-radius: 50px;
+            border-bottom-right-radius: 50px;
+            width: 180px;
+            padding: 5px;
+            margin-top: 15px;
+        }
+
+        /* RIGHT SIDE */
+        #right_side{
+            background-color: rgb(250, 126, 37);
+            border-top-right-radius: 15px;
+            border-bottom-right-radius: 15px;
+            height: 570px;
+            width: 290px;
+            color: #f2f2f2;
+        }
+
+        img{
+            display: block;
+            margin: auto;
+        }
+
+        .center-text{
+            text-align: center;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        li{
+            list-style: none;
+            padding-left: 0px;
+        }
+
+        #right_menuhead{
+            background-color:  brown;
+            border-top-right-radius: 50px;
+            border-bottom-right-radius: 50px;
+            width: 180px;
+            padding: 5px;
+            margin-top: 15px;
+            color: #f2f2f2;
+        }
+
+        #food{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+                justify-content: center;
+        }
+        #food img{
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="container">
+
+        <div id="menucard">
+            <img src="images/resto_logo.jpg" height="150" width="128">
+
+            <div id="headline">Hotel Sarthak Palace</div>
+            <div id="since">A LEGEND. SINCE 1953</div>
+
+            <div class="center-text">TAKEAWAY MENU</div>
+
+            <p id="menuhead">BIRYANIS</p>
+            <ol>
+                <li>Chicken Biryani&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+            ₹210</li>
+                        <li>Mutton Biryani &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹253</li>
+            <li>Egg Biryani &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹154</li>
+            <li>Veg. Biryani &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹154</li>
+            <li>Veg. Family Pack &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹253</li>
+
+            </ol>
+            <p id="menuhead">STARTERS</p>
+              <ol>
+            <li>Chilli Chicken&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+            ₹264</li>
+            <li>Chicken 65 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹264</li>
+            <li>Pepper Chicken &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹264</li>
+            <li>Panner 65 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹196</li>
+            <li>Veg. Manchurian &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹189</li></ol>
+        </div>
+
+        <div id="right_side">
+            <p id="right_menuhead">DESSERTS</p>
+             <ol>
+                <li>Qubani Ka Meetha&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+            ₹107</li>
+                            <li>Double Ka Meetha &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ₹73</li>
+
+            </ol>
+             <p id="right_menuhead">BEVERAGES</p>
+             <ol>
+                <li>Diet Coke | Thums Up | Mineral Water | Mazza | Sprite | Coke Tin | Coke | Fanta MRP</li>
+            </ol>
+            <div id="food">
+            <img src="images/chicken.jpg" height="100px">
+            <img src="images/naan.jpg" height="100px" width="100px">
+            <img src="images/egg.jpg" height="100px" width="100px">
+            <img src="images/mutton.jpg" height="100px" width="100px">
+            <img src="images/manchurian.jpg" height="100px" width="100px">
+            <img src="images/panner.jpg" height="100px" width="100px">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
